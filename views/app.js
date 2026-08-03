@@ -135,6 +135,14 @@ document.addEventListener('DOMContentLoaded', () => {
             liveUrl: '#',
             repoUrl: 'https://github.com/ANT0N9/Asistente-IA.git'
         },
+        6: {
+            title: 'Clinica Sanatrix',
+            description: 'Colaboración en el desarrollo de un sitio web para la clínica Sanatrix, utilizando WordPress y Elementor Pro para crear un diseño atractivo y funcional, ademas de mantener y actualizar el sitio web según las necesidades del cliente.',
+            technologies: ['Wordpress', 'ElementorPro', 'PHP'],
+            imageUrl: '/img/Clinica2.jpg',
+            liveUrl: 'https://sanatrix.com.ve/',
+            repoUrl: '#'
+        },
     };
 
     const techColorMap = {
